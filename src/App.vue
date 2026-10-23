@@ -436,6 +436,6 @@ onBeforeUnmount(() => {
 .paste-button-row .primary-button { margin: 0; }
 .paste-button-row .secondary-button { padding: 10px 14px; font-size: 12px; }
 @media (max-width: 480px) { .paste-button-row { width: 100%; flex-direction: column; }.paste-button-row button { width: min(100%, 240px); justify-content: center; } }
-.image-export-error { margin: 0; padding: 10px 20px; color: #9d4d38; background: #fff2eb; border-bottom: 1px solid #ecd9cf; font-size: 11px; }
-.encode-notes { padding: 8px 20px; color: #8e7144; background: #fbf5e8; font-size: 10px; }.encode-notes p + p { margin-top: 5px; }
+.image-export-error { margin: 0; padding: 10px 20px; color: var(--fc-danger, #9d4d38); background: var(--fc-danger-soft, #fff2eb); border-bottom: 1px solid var(--fc-danger, #ecd9cf); font-size: 11px; }
+.encode-notes { padding: 8px 20px; color: var(--fc-warning, #8e7144); background: var(--fc-warning-soft, #fbf5e8); font-size: 10px; }.encode-notes p + p { margin-top: 5px; }
 </style>
