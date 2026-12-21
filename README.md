@@ -155,3 +155,9 @@ API 地址通过 `VITE_ONMYOJI_API_URL` 配置，默认 `https://api.fireschain.
 - [ONNX Runtime Web](https://onnxruntime.ai/docs/tutorials/web/)
 
 模型与运行库遵循各自的上游许可证。`setup` 会复制可用的 PaddleOCR / ONNX Runtime 许可证文件到运行目录。
+
+## License
+
+自本次许可声明生效起，FiresChain 持有版权的项目原创代码采用 [MIT + NO CLAUDE License (MITNC-1.0)](./LICENSE)。再分发时须遵守第 2 条的限制。
+
+许可范围不包括 src/data 下的游戏数据、外部游戏素材、PaddleOCR 模型及 ONNX Runtime。第三方代码、依赖及素材仍遵循各自的许可。
